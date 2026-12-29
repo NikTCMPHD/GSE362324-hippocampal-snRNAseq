@@ -1,0 +1,28 @@
+library(SoupX)
+library(Matrix)
+args=commandArgs(TRUE)
+cache="tmp/soupwork/cache"
+qc=read.csv(file.path(args[1],"soupx_sample_qc_and_ambient_profile.csv"))
+f=read.delim(gzfile(file.path(args[2],"1.CellRanger/C1/filtered_feature_bc_matrix/features.tsv.gz")),header=FALSE,quote="")
+g=read.delim(file.path(args[1],"Table_S4d_verified.tsv"))
+expN=c(2156,1673,2030,2642,2137,1810)
+run=function(i){
+ s=qc$sample[i]
+ sc=readRDS(file.path(cache,paste0("channel_",s,".rds")))
+ sc$toc=readRDS(file.path(cache,paste0("toc_",s,".rds")))
+ set.seed(20224083+i)
+ fit=autoEstCont(sc,doPlot=FALSE)
+ dd=fit$fit$dd
+ tg=unique(dd$gene)
+ stopifnot(length(tg)==100,nrow(dd)==3000,sum(dd$useEst)==expN[i],fit$fit$rhoEst==qc$rho_auto[i])
+ v=fit$fit$markersUsed
+ if(i==1)print(head(v))
+ cl=names(split(rownames(sc$metaData),sc$metaData$clusters))
+ stopifnot(identical(rep(tg,30),dd$gene))
+ by=matrix(dd$useEst,nrow=100)
+ data.frame(sample=s,rank=1:100,Ensembl_ID=tg,symbol=f$V2[match(tg,f$V1)],tfidf=dd$tfidf[1:100],soup_fraction=dd$soupExp[1:100],n_clusters_used=rowSums(by),clusters_used=apply(by,1,function(z)paste(sort(as.integer(cl[z])),collapse=" ")),module15=tg %in% g$ensembl_id[g$shared_15],rho_auto=fit$fit$rhoEst)
+}
+z=do.call(rbind,lapply(1:6,run))
+print(c(nrow(z),length(unique(z$Ensembl_ID)),sum(z$n_clusters_used>0),sum(z$module15)))
+stopifnot(!anyNA(z))
+write.csv(z[order(z$sample,z$rank),],file.path(args[3],"Fig_S6a_SoupX_auto_markers.csv"),row.names=FALSE)
