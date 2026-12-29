@@ -1,0 +1,31 @@
+cluster	reviewed_cell_type	review_status	analysis_set	evidence
+1	Neurons	lineage_supported		General neuronal panel 98.6%. Excitatory markers present; fine subtype unresolved.
+2	Astrocytes	lineage_supported	astrocyte_primary	Astrocyte panel 98.2%. Slc1a2 and Slc1a3 detected in 99.8% and 94.2%. Reproduced across six samples.
+3	Excitatory neurons	lineage_supported		General neuronal and excitatory panels 99.0% and 82.1%.
+4	Neurons, heterogeneous	provisional		General neuronal panel 86.2%; 72.6% of nuclei come from C2. Keep separate from defined neuronal subsets.
+5	Mature oligodendrocytes	lineage_supported	mature_oligodendrocyte_comparator	Mature oligodendrocyte panel 99.7%. Mbp, Plp1, Mobp, Mog and Aspa support mature identity across all six samples. Some neuronal transcripts are co-detected.
+6	Neurons	lineage_supported		General neuronal panel 99.1%. Excitatory markers present; fine subtype unresolved.
+7	Excitatory neurons	lineage_supported		General neuronal and excitatory panels 99.9% and 77.9%.
+8	Inhibitory neuron-enriched	lineage_enriched		Gad1 and Gad2 detected in 69.7% and 68.3%. OPC transcripts occur in part of the cluster.
+9	Excitatory neurons	lineage_supported		General neuronal and excitatory panels 99.9% and 93.8%. Mpz undetected; Egr2 detected in 0.3%.
+10	Excitatory neurons	lineage_supported		General neuronal and excitatory panels 99.8% and 79.9%. Mpz and Egr2 detected in 0.1% and 0.5%.
+11	Oligodendrocyte precursor cells	lineage_supported		OPC panel 96.6%, with Vcan, Pdgfra, Cspg4 and Lhfpl3. Some neuronal transcripts are co-detected.
+12	Microglia	lineage_supported		Microglial panel 93.8%, with P2ry12, Cx3cr1 and Tmem119.
+13	Excitatory neurons	lineage_supported		General neuronal and excitatory panels 99.8% and 90.1%.
+14	Mature oligodendrocyte and neuronal signatures	mixed_markers		Mature oligodendrocyte and neuronal panels co-detected in 97.5% of nuclei.
+15	Endothelial-enriched vascular cells	lineage_enriched		Endothelial panel 99.7%. Endothelial and mural panels co-detected in 46.7% of nuclei.
+16	Astrocyte and neuronal signatures	mixed_markers		Astrocyte and neuronal panels co-detected in 93.1% of nuclei.
+17	Ependymal-like cells	provisional		Ependymal panel 79.5%, with Dnah12, Cfap43, Ccdc153, Pifo and Foxj1. Weak progenitor signature.
+18	Perivascular stromal cells	provisional		Mural and fibroblast-associated transcripts present (Pdgfrb, Abcc9, Col1a2, Dcn). Fine identities unresolved.
+19	Excitatory neurons	lineage_supported		General neuronal and excitatory panels 100.0% and 97.9%. OPC and microglial transcripts occur in part of the cluster.
+20	Astrocyte and oligodendrocyte signatures	mixed_markers		Astrocyte and mature oligodendrocyte panels co-detected in 79.5% of nuclei.
+21	Mature oligodendrocyte and neuronal signatures	mixed_markers		Mature oligodendrocyte and neuronal panels co-detected in 99.0% of nuclei.
+22	Astrocyte and neuronal signatures	mixed_markers		Astrocyte and neuronal panels co-detected in 98.7% of nuclei.
+23	Reln-rich neuronal-like cells	provisional		Reln detected in 94.5% and Syt1 in 97.7%. Excitatory and inhibitory identities unresolved.
+24	Microglial and neuronal signatures	mixed_markers		Microglial and neuronal panels co-detected in 89.3% of nuclei.
+25	Mature oligodendrocyte and microglial signatures	mixed_markers		Mature oligodendrocyte and microglial panels co-detected in 86.9% of nuclei.
+26	OPC and neuronal signatures	mixed_markers		OPC and neuronal panels co-detected in 99.2% of nuclei.
+27	Astrocyte and OPC signatures	mixed_markers		Astrocyte and OPC panels co-detected in 87.6% of nuclei.
+28	Mature oligodendrocyte and neuronal signatures	mixed_markers		Mature oligodendrocyte and neuronal panels co-detected in 97.0% of nuclei.
+29	OPC and neuronal signatures	mixed_markers		OPC and neuronal panels co-detected in 100.0% of nuclei.
+30	Astrocyte and endothelial signatures	mixed_markers		Astrocyte and endothelial panels co-detected in 84.5% of nuclei.

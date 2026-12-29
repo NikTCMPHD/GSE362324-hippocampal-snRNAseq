@@ -1,0 +1,15 @@
+run_id	scenario	seed	samples	nuclei_per_sample	candidate_symbols
+main01	main	50101	M1,M2,M3	250	Fkbp5,Hspa5
+main02	main	50102	M1,M2,M3	250	Fkbp5,Hspa5
+main03	main	50103	M1,M2,M3	250	Fkbp5,Hspa5
+main04	main	50104	M1,M2,M3	250	Fkbp5,Hspa5
+main05	main	50105	M1,M2,M3	250	Fkbp5,Hspa5
+low01	lower_nuclei	50201	M1,M2,M3	150	Fkbp5,Hspa5
+low02	lower_nuclei	50202	M1,M2,M3	150	Fkbp5,Hspa5
+low03	lower_nuclei	50203	M1,M2,M3	150	Fkbp5,Hspa5
+noM1a	without_M1	50301	M2,M3	250	Fkbp5,Hspa5
+noM1b	without_M1	50302	M2,M3	250	Fkbp5,Hspa5
+noM2a	without_M2	50303	M1,M3	250	Fkbp5,Hspa5
+noM2b	without_M2	50304	M1,M3	250	Fkbp5,Hspa5
+noM3a	without_M3	50305	M1,M2	250	Fkbp5,Hspa5
+noM3b	without_M3	50306	M1,M2	250	Fkbp5,Hspa5
